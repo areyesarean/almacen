@@ -5,4 +5,5 @@ export interface Warehouse {
   name: string;
 }
 
+//Esto toma un Warehouse y le quita el id ya que al crear aun no lo tienes
 export type UpWarehouse =  Omit<Warehouse, "id">

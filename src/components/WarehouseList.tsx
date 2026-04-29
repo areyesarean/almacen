@@ -2,6 +2,11 @@ import { useEffect, useState } from "react";
 import { getWarehouses, deleteWarehouse } from "../services/api";
 import type { Warehouse } from "../types";
 
+/**
+ * 
+ * Esta lista ahora mismo no se entera cuando se crea un nuevo item, necesitamos elevar el estado al padre para poder actualizarla
+ */
+
 export default function WarehouseList() {
   const [warehouses, setWarehouses] = useState<Warehouse[]>([]);
 
